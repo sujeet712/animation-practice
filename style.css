@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.box {
+    height: 200px;
+    background-color: #46a8c5;
+    margin: 40px;
+    color: white;
+    font-size: 40px;
+}
+
+.rotate {
+    height: 200px;
+    width: 200px;
+    background-color: #46a8c5;
+    margin: 40px;
+    color: white;
+    font-size: 40px;
+    transform: rotate(0deg);
+    animation: raotate1 3s ease 0s infinite alternate;
+    /*  animation-name: rotate1;
+   animation-name: rotate2;
+   animation-duration: 3s;
+   animation-timing-function: ease;
+   animation-iteration-count: infinite;
+   animation-direction: alternate; */
+}
+
+@keyframes rotate1 {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(45deg);
+
+    }
+
+    75% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(-45deg);
+    }
+}
+
+@keyframes rotate2 {
+    0% {
+        transform: color(#1e90ff);
+    }
+
+    50% {
+        transform: color(#ff3300);
+
+    }
+
+    75% {
+        transform: color(#ff3300);
+    }
+
+    100% {
+        transform: color(#1e90ff);
+    }
+}
+
+.rotate {
+    height: 200px;
+    width: 200px;
+    background-color: #46a8c5;
+    margin: 40px;
+    color: white;
+    font-size: 40px;
+    transform: rotate(0deg);
+    animation-name: rotate1;
+    /* animation-name: rotate2; */
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rotate1 {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(45deg);
+
+    }
+
+    75% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(-45deg);
+    }
+}
+
+
+.scale {
+    height: 200px;
+    width: 200px;
+    background-color: #46a8c5;
+    margin: 40px;
+    color: white;
+    font-size: 40px;
+    transform: scale(1);
+    animation-name: scale2;
+    /* animation-name: rotate2; */
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes scale2 {
+    0% {
+        transform: scale(0.5);
+    }
+
+    50% {
+        transform: scale(0.25);
+
+    }
+
+    75% {
+        transform: scale(0.5);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.skew {
+    height: 200px;
+    width: 200px;
+    background-color: #46a8c5;
+    margin: 40px;
+    color: white;
+    font-size: 40px;
+    transform: skew(0deg);
+    animation-name: skew2;
+    /* animation-name: rotate2; */
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes skew2 {
+    0% {
+        transform: skew(0deg);
+    }
+
+    50% {
+        transform: skew(20deg);
+
+    }
+
+    75% {
+        transform: skew(0deg);
+    }
+
+    100% {
+        transform: skew(-20deg);
+    }
+}
